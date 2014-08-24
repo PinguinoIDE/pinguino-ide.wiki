@@ -1,2 +1,1 @@
-hOLA MAKJSDHFKAJSH
-***
+<http://pinguino.cc/>
