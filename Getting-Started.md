@@ -8,13 +8,13 @@ ____
 ___
 
 ## Configure board
-The first thing that you must do before to program any Pinguino board is configure the IDE for you board.  
-In the menu **Settings >> Board configuration** you should view a window where you can edit options for your own board and **Accept** configurations.  
+The first thing that you must do before to program any Pinguino board is configure the IDE for your board.  
+Go to menu **Settings >> Board configuration** and you should view a window where you can edit options for your own board and **Accept** configurations.  
 ![Pinguino IDE - Board configuration](https://lh6.googleusercontent.com/-dEB9sSRW9Pw/U_kejchTQ_I/AAAAAAAAHdc/FA4nowLs3OI/w408-h540-no/config.png)
 
 ## Compiling and Uploading code
 ### Compiling
-Once it has configured the board that you will be used, you must compile your code, you can do it from menu **Pinguino >> Compile** of with **F5** key, and if the compilaction was successful the **Upload** option will be enabled, else the error log will show errors and/or warnings.  
+Once it has configured the board that you will be used, you must compile your code, this can do it from menu **Pinguino >> Compile** of with **F5** key, and if the compilaction was successful the **Upload** option will be enabled, else, the error log will show errors and/or warnings.  
 ![](https://lh3.googleusercontent.com/-kZ-YftsJlNk/U_k6lGoC6YI/AAAAAAAAHeo/JmkZKO9OReg/w653-h521-no/compile1.png)
 ### Uploading
 This option only will be enabled after a successful compilation, then you can upload your code to Pinguino, but first your board must be in bootloader mode (you could check how to set bootloader mode for your Pinguino).
