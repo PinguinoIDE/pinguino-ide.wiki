@@ -28,3 +28,35 @@ Many libraries are not documented, please, [help us](http://wiki.pinguino.cc/ind
 ![](https://lh5.googleusercontent.com/-mB_3NVIwqXE/U_k8bk-CzoI/AAAAAAAAHfM/Hp9dsYjJUlk/w375-h586-no/wiki1.png)
 
 ## Library manager
+For this feature you must have installed some of the follows requirements:
+  * [gitpython] (https://pypi.python.org/pypi/GitPython)
+  * [hgapi] (https://pypi.python.org/pypi/hgapi)
+  * [pysvn] (http://pysvn.tigris.org/project_downloads.html)
+
+This new feature allow to install and manage new libraries, from third party.
+
+Go to menu **Pinguino >> Library manager** and you must get a window like follows:
+![Library Manager](https://lh4.googleusercontent.com/-0ON58egWxOE/VBpiWM36RiI/AAAAAAAAHlc/qVB_RtPE3NQ/w917-h483-no/manager1.png)
+
+Now we are going to install a new library from a git repository, we are going to use [this template](https://github.com/PinguinoIDE/pinguino-lib_template), so, we need the **Clone URL**, in this case is **[git@github.com:PinguinoIDE/pinguino-lib_template.git](git@github.com:PinguinoIDE/pinguino-lib_template.git)** via ssh or **[https://github.com/PinguinoIDE/pinguino-lib_template.git](https://github.com/PinguinoIDE/pinguino-lib_template.git)** via https.
+
+####Adding source
+We must add the source for the new library, in the tab (**Sources**) we can update it (via repository) and remove it.
+  * Copy the **Clone URL** in the line edit.
+  * Select **Git** option.
+  * Click on **Add**.
+
+![](https://lh6.googleusercontent.com/-WWoiAM8GhP0/VBpiWS1LFNI/AAAAAAAAHlo/n_37yZasx40/w917-h483-no/manager2.png)
+
+####Managing libraries
+In the next tab **Libraries** we can enable or disable the new library.
+  * Check the library that you can enable.
+  * Apply new changes.
+
+![](https://lh3.googleusercontent.com/-mKRz_twVts8/VBpiW1TuFpI/AAAAAAAAHls/ZqhWY8AO0ec/w917-h483-no/manager4.png)
+
+Now we can use the new library in the IDE, if the new library has examples, we can find them in file browser with the option **Third party libraries**.
+
+![](https://lh6.googleusercontent.com/-f_e7YYe34tE/VBpnuHJE2II/AAAAAAAAHmU/tzwcGwbg-vQ/w474-h423-no/manager5.png)
+
+![](https://lh6.googleusercontent.com/-eNmkLj2n_SY/VBpnf2cle0I/AAAAAAAAHmA/PSWD7MTxSW4/w1036-h583-no/manager6.png)
