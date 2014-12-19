@@ -14,7 +14,7 @@ Go to menu **Settings >> Board configuration** and you should view a window wher
 
 ## Compiling and Uploading code
 ### Compiling
-Once it has configured the board that you will be used, you must compile your code, this can do it from menu **Pinguino >> Compile** of with **F5** key, and if the compilaction was successful the **Upload** option will be enabled, else, the error log will show errors and/or warnings.  
+Once it has configured the board that you will be used, you must compile your code, this can do it from menu **Pinguino >> Compile** or with **F5** key, and if the compilaction was successful the **Upload** option will be enabled, else, the error log will show errors and/or warnings.  
 ![](https://lh3.googleusercontent.com/-kZ-YftsJlNk/U_k6lGoC6YI/AAAAAAAAHeo/JmkZKO9OReg/w653-h521-no/compile1.png)
 ### Uploading
 This option only will be enabled after a successful compilation, then you can upload your code to Pinguino, but first your board must be in bootloader mode (you could check how to set bootloader mode for your Pinguino).
