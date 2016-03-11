@@ -1,5 +1,3 @@
-# Python PinguinoAPI
-
 This is a simple API that allow to compile **Pinguino** source code without compilers locally installed.  
 For practical uses we write a [Python module](https://pypi.python.org/pypi?%3Aaction=pkg_edit&name=pinguinoapi) that make more easy working with it.
 
