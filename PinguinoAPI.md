@@ -1,12 +1,12 @@
 This is a simple API that allow to compile **Pinguino** source code without compilers locally installed.  
-For practical uses we write a [Python module](https://pypi.python.org/pypi?%3Aaction=pkg_edit&name=pinguinoapi) that make more easy working with it.
+For practical uses we write a [Python module](https://pypi.python.org/pypi/pinguinoapi) that make more easy working with it.
 
 The source code is available in [this repository](https://bitbucket.org/pinguinocloud/pinguino-api/src).
 
 ***
 
 ### Installation
-The module is available in [PYPI](https://pypi.python.org/pypi?%3Aaction=pkg_edit&name=pinguinoapi)
+The module is available in [PYPI](https://pypi.python.org/pypi/pinguinoapi)
 ```bash
 pip install pinguino-api
 ```
